@@ -1,44 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Document</title>
-</head>
-<body>
-    <div class="cart-item">
-  <img src="img/product1.jpg" alt="Produit 1" class="item-img">
-  <h3 class="item-title">Produit 1</h3>
-  <p class="item-price">50</p>
-
-  <div class="quantity">
-    <button class="minus">−</button>
-    <span class="quantity-value">1</span>
-    <button class="plus">+</button>
-  </div>
-
-  <button class="delete">🗑️</button>
-  <button class="heart">♡</button>
-</div>
-
-<div class="cart-item">
-  <img src="img/product2.jpg" alt="Produit 2" class="item-img">
-  <h3 class="item-title">Produit 2</h3>
-  <p class="item-price">30</p>
-
-  <div class="quantity">
-    <button class="minus">−</button>
-    <span class="quantity-value">2</span>
-    <button class="plus">+</button>
-  </div>
-
-  <button class="delete">🗑️</button>
-  <button class="heart">♡</button>
-</div>
-
-<h2>Total : <span id="total-price">0</span> €</h2>
-
-    <script src="script.js"></script>
-</body>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zakaria Touati - Développeur Frontend</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: #f7f9fc;
+        color: #222;
+        text-align: center;
+      }
+      .hero {
+        padding: 120px 20px;
+        background: linear-gradient(135deg, #007bff, #00bcd4);
+        color: white;
+      }
+      .hero h1 {
+        font-size: 3rem;
+        margin-bottom: 0.5rem;
+      }
+      .hero p {
+        font-size: 1.3rem;
+        margin-bottom: 1.5rem;
+      }
+      .hero button {
+        background-color: white;
+        color: #007bff;
+        border: none;
+        padding: 12px 25px;
+        font-size: 1rem;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      .hero button:hover {
+        background-color: #f1f1f1;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="hero">
+      <h1>Zakaria Touati</h1>
+      <p>Développeur Frontend passionné par le design et le code</p>
+      <button>Voir mes projets</button>
+    </section>
+  </body>
 </html>
